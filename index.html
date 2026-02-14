@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akhila Manepalli | Full Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+
+/* ===== PROFESSIONAL ANIMATED BACKGROUND ===== */
+body{
+  color:#fff;
+  transition:.3s;
+  background:linear-gradient(120deg,#0b1220,#0e1a35,#13264a,#0e1a35);
+  background-size:300% 300%;
+  animation:gradientMove 12s ease infinite;
+}
+@keyframes gradientMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* LIGHT MODE */
+body.light{
+  background:#f4f6fb;
+  color:#111;
+  animation:none;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;top:0;width:100%;
+  display:flex;justify-content:center;gap:22px;
+  padding:14px;
+  backdrop-filter:blur(12px);
+  background:rgba(10,15,30,0.65);
+}
+body.light nav{background:#ffffffcc}
+
+nav a{
+  color:#dfe6ff;
+  text-decoration:none;
+  font-weight:500;
+}
+body.light nav a{color:#333}
+nav a:hover{color:#4da3ff}
+
+/* TOGGLE BUTTON */
+.toggle{
+  position:fixed;
+  right:15px;
+  top:12px;
+  background:#4da3ff;
+  border:none;
+  color:#fff;
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* HERO */
+header{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+header h1{font-size:2.6rem}
+header span{color:#4da3ff}
+.role{margin-top:8px;color:#9fb3ff}
+
+/* BUTTON */
+.btn{
+  margin-top:18px;
+  padding:10px 20px;
+  background:#4da3ff;
+  color:#fff;
+  border:none;
+  border-radius:22px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+.btn:hover{
+  background:#2f8cff;
+  transform:translateY(-2px);
+}
+
+/* SECTION */
+section{
+  padding:90px 20px;
+  max-width:1050px;
+  margin:auto;
+}
+h2{text-align:center;margin-bottom:30px;color:#4da3ff}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.06);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:18px;
+  transition:.3s;
+  border:1px solid rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+}
+body.light .card{
+  background:#fff;
+  border:1px solid #ddd;
+}
+.card:hover{transform:translateY(-5px)}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:18px;
+}
+
+/* PROJECT IMAGE */
+.projects img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* SCROLL ANIMATION */
+.hidden{opacity:0;transform:translateY(30px);transition:0.8s}
+.show{opacity:1;transform:translateY(0)}
+
+footer{
+  text-align:center;
+  padding:18px;
+  background:#050814;
+}
+body.light footer{background:#eaeef7}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleMode()">🌙 / ☀</button>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#cert">Certifications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<h1>Hi, I'm <span>Akhila Manepalli</span></h1>
+<div class="role">Full Stack Developer</div>
+<a href="#projects" class="btn">View Projects</a>
+</header>
+
+<section id="about" class="hidden">
+<h2>Objective</h2>
+<div class="card">
+Highly motivated and detail-oriented Information Technology student with strong foundations in Full-Stack Development, Data Structures, and problem solving. Passionate about building scalable, real-world applications and continuously learning modern technologies. Seeking a challenging software development role where I can contribute innovative solutions, grow technically, and deliver impactful results in a professional environment.
+</div>
+</section>
+
+<section id="skills" class="hidden">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card">Java</div>
+<div class="card">Python</div>
+<div class="card">JavaScript</div>
+<div class="card">React</div>
+<div class="card">Spring Boot</div>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+</div>
+</section>
+
+<section id="projects" class="hidden">
+<h2>Projects</h2>
+<div class="grid projects">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b">
+<b>To-Do List Management</b>
+<p>Full-stack task management system with authentication, CRUD operations, and responsive UI using Spring Boot and MySQL.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b">
+<b>Weather Web App</b>
+<p>Real-time weather forecasting application using REST API with clean and modern responsive interface.</p>
+</div>
+
+</div>
+</section>
+
+<section id="cert" class="hidden">
+<h2>Certifications</h2>
+<div class="card">
+Basic Python Programming — Coursera<br><br>
+Generative AI — Coursera<br><br>
+AWS Cloud Practitioner — L&T Edutech<br><br>
+AWS Cloud Foundations — AWS Academy
+</div>
+</section>
+
+<section id="contact" class="hidden">
+<h2>Contact</h2>
+<div class="card">
+Email: akhilamanepalli2006@gmail.com<br>
+Phone: +91 7093102980<br><br>
+
+<a href="https://github.com/akhilamanepalli" class="btn" target="_blank">GitHub</a>
+<a href="https://www.linkedin.com/in/akhila-manepalli-3a253a328" class="btn" target="_blank">LinkedIn</a>
+</div>
+</section>
+
+<footer>
+© 2026 Akhila Manepalli | Portfolio
+</footer>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting) entry.target.classList.add("show");
+});
+});
+document.querySelectorAll(".hidden").forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
